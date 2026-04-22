@@ -1,0 +1,45 @@
+{
+  "name": "Business Dark Theme",
+  "dataColors": [
+    "#EC4899",
+    "#F59E0B",
+    "#D946EF",
+    "#3B82F6",
+    "#10B981",
+    "#EF4444"
+  ],
+  "background": "#0B1F3A",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#EC4899",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": [{ "solid": { "color": "#FFFFFF" } }],
+        "fontSize": 12,
+        "fontFamily": "Segoe UI"
+      }
+    },
+
+    "card": {
+      "*": {
+        "background": [{ "solid": { "color": "#0F2A4A" } }],
+        "border": [{ "color": { "solid": { "color": "#EC4899" } }, "radius": 8 }]
+      }
+    },
+
+    "title": {
+      "*": {
+        "color": [{ "solid": { "color": "#FFFFFF" } }],
+        "fontSize": 16
+      }
+    },
+
+    "slicer": {
+      "*": {
+        "background": [{ "solid": { "color": "#0F2A4A" } }],
+        "border": [{ "color": { "solid": { "color": "#F59E0B" } } }]
+      }
+    }
+  }
+}
